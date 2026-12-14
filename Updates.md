@@ -4,11 +4,13 @@
 
 ## Latest updates
 
+- **14 December 2026 · Wiki pages reorganised.** On the Docs site, Wiki Home comes first and the other guides are listed alphabetically. Project updates now have their own page.
+
 -   26-05-20 - Both Versions of the User Display (VG34 and VG35), are now is stock.
 
--   26-04-08 - Production Boards in Test
-
 ## Repository update history
+
+-   26-04-08 - Production Boards in Test
 
 -   26-03-15 - Pre-Production
 
