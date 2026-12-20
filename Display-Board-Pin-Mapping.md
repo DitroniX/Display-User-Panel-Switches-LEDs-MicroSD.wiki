@@ -53,9 +53,6 @@
 
 Also see [Discussions](https://github.com/DitroniX/DitroniX/discussions/9)
 
+## Related board reference
 
-
-
-
-
-
+[Board devices and functions](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
