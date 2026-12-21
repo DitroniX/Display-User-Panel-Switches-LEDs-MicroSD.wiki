@@ -15,7 +15,7 @@
 
 <a href="https://raw.githubusercontent.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/main/Datasheets%20and%20Information/Diagrams/gr35-Board-Devices-and-Interfaces-1.2604.103-r2.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/main/Datasheets%20and%20Information/Diagrams/gr35-Board-Devices-and-Interfaces-1.2604.103-r2.png" alt="GR35 user panel board devices and interfaces diagram" /></a>
 
-Click a diagram to open the full-size image in a new tab. The diagram page also provides vector artwork and the schematic-to-diagram coverage detail.
+Open a diagram in a new tab. The browser fits it to the window; click the image there to zoom to 100%. The diagram page also provides vector artwork and the device and interface overview.
 <!-- board-diagram:end -->
 
 ## User Display Panel VG35 Schematic
