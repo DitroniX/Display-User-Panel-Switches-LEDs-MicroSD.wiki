@@ -1,18 +1,5 @@
 # GR34 and GR35 Display Panels schematic diagrams
 
-<!-- schematic-pdf-table:start -->
-## Schematic PDF downloads
-
-The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
-
-| Board revision | Colour PDF | BK (black) PDF |
-| --- | --- | --- |
-| 1.2604.101 | [Colour](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/blob/main/Datasheets%20and%20Information/Display%20User%20Panel%20VG-GR34%201.2604.101%20Schematic.pdf) | [BK (black)](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/blob/main/Datasheets%20and%20Information/Display%20User%20Panel%20VG-GR34%201.2604.101%20Schematic%20BLK.pdf) |
-| GR35 — 1.2604.103 | Not Available | Not Available |
-<!-- schematic-pdf-table:end -->
-
-Select the drawing that matches your board revision and variant.
-
 <!-- board-diagram:start -->
 ## Graphical board overview
 
@@ -32,3 +19,16 @@ Select the drawing that matches your board revision and variant.
 
 Open a diagram in a new tab. The browser fits it to the window; click the image there to zoom to 100%. The diagram page also provides vector artwork and the device and interface overview.
 <!-- board-diagram:end -->
+
+<!-- schematic-pdf-table:start -->
+## Schematic PDF downloads
+
+The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
+
+| Board revision | Colour PDF | BK (black) PDF |
+| --- | --- | --- |
+| 1.2604.101 | [Colour](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/blob/main/Datasheets%20and%20Information/Display%20User%20Panel%20VG-GR34%201.2604.101%20Schematic.pdf) | [BK (black)](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/blob/main/Datasheets%20and%20Information/Display%20User%20Panel%20VG-GR34%201.2604.101%20Schematic%20BLK.pdf) |
+| GR35 — 1.2604.103 | Not Available | Not Available |
+<!-- schematic-pdf-table:end -->
+
+Select the drawing that matches your board revision and variant.
