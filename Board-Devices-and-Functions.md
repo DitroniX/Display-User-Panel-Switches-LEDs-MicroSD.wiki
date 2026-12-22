@@ -24,7 +24,7 @@ This is the canonical device reference for **GR34 and GR35 Display Panels**. It 
 
 ## Hardware source and revision
 
-Latest panel sources reviewed: **Display User Panel VG-GR34 1.2604.101 Schematic.pdf** and **Display User Panel VG-GR35 1.2604.103.pdf**.
+Latest panel sources reviewed: **Display User Panel VG-GR34 1.2604.101 Schematic.pdf** and **Display User Panel VG-GR35 1.2604.103 Schematic.pdf**.
 
 GR34 and GR35 are host-driven panels, not independent MCU boards. An OLED is an external fitted display option, with its own SH1106/SSD1306-compatible driver. The two panel layouts have separate schematic and connector pages.
 

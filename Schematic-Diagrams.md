@@ -27,8 +27,8 @@ The colour PDF helps distinguish signals and connections when viewing the schema
 
 | Board revision | Colour PDF | BK (black) PDF |
 | --- | --- | --- |
+| VG-GR35 1.2604.103 | [Colour](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/blob/main/Datasheets%20and%20Information/Display%20User%20Panel%20VG-GR35%201.2604.103%20Schematic.pdf) | [BK (black)](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/blob/main/Datasheets%20and%20Information/Display%20User%20Panel%20VG-GR35%201.2604.103%20Schematic%20BK.pdf) |
 | 1.2604.101 | [Colour](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/blob/main/Datasheets%20and%20Information/Display%20User%20Panel%20VG-GR34%201.2604.101%20Schematic.pdf) | [BK (black)](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/blob/main/Datasheets%20and%20Information/Display%20User%20Panel%20VG-GR34%201.2604.101%20Schematic%20BLK.pdf) |
-| GR35 — 1.2604.103 | Not Available | Not Available |
 <!-- schematic-pdf-table:end -->
 
 Select the drawing that matches your board revision and variant.

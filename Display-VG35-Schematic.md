@@ -25,11 +25,9 @@ Open a diagram in a new tab. The browser fits it to the window; click the image 
 
 The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
 
-A schematic PDF is not currently available for these revisions.
-
 | Board revision | Colour PDF | BK (black) PDF |
 | --- | --- | --- |
-| 1.2604.103 | Not Available | Not Available |
+| VG-GR35 1.2604.103 | [Colour](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/blob/main/Datasheets%20and%20Information/Display%20User%20Panel%20VG-GR35%201.2604.103%20Schematic.pdf) | [BK (black)](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/blob/main/Datasheets%20and%20Information/Display%20User%20Panel%20VG-GR35%201.2604.103%20Schematic%20BK.pdf) |
 <!-- schematic-pdf-table:end -->
 
 ## Related board reference
