@@ -2,6 +2,12 @@
 
 Welcome to the Display User Panel - Switches LEDs MicroSD wiki!
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Code docs](https://docs.ditronix.net/code/Display-User-Panel-Switches-LEDs-MicroSD/) · [Board devices](https://docs.ditronix.net/projects/display-panels/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/display-panels/Schematic-Diagrams) · [Discussions](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/discussions)
+<!-- /ditronix-guide-links -->
+
 Display User Panel
 
 ![Display User Panel](https://github.com/DitroniX/Display-User-Panel-Switches-LEDs-MicroSD/blob/main/Datasheets%20and%20Information/Display%20User%20Panel%20-%20Features.png)
